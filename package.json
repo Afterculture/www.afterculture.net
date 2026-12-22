@@ -9,5 +9,6 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
     "tailwindcss": "^4.3.5"
-  }
+  },
+  "packageManager": "bun@1.2.14"
 }
