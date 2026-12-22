@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Lexigrapher's Guild: A Manifesto</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="tailwind.css">
     <!-- Chosen Palette: Midnight Cypher -->
     <!-- Application Structure Plan: A single-page, scrollable document format was chosen to present the manifesto in a linear, focused manner, suitable for a text-heavy piece. A sticky header provides persistent navigation, allowing users to jump between sections non-linearly. The core interactivity lies in the hypertextual nature of the content itself. Key terms are highlighted and, upon interaction, reveal deeper definitions or related concepts in a modal overlay. This structure supports both a traditional cover-to-cover reading and a more exploratory, web-like engagement with the ideas, which is fitting for a "hypertext manifesto." The goal is an immersive, intellectual experience that mirrors the content's focus on the interconnectedness of language. -->
     <!-- Visualization & Content Choices: Report Info: Conceptual Manifesto -> Goal: Deepen understanding of key philosophical terms -> Viz/Presentation Method: Textual content with interactive keyword highlights -> Interaction: On-click modals displaying definitions/commentary -> Justification: As the source material is entirely philosophical and textual, traditional data visualization is inappropriate. The chosen interaction method turns the text itself into an explorable network of ideas, directly serving the goal of intellectual exploration and reinforcing the hypertext theme. -> Library/Method: Vanilla JavaScript for DOM manipulation and event handling. -->
@@ -55,7 +55,7 @@
 </head>
 <body class="antialiased">
 
-    <header id="header" class="bg-black/80 backdrop-blur-sm sticky top-0 z-50 transition-all duration-300">
+    <header id="header" class="bg-black/80 backdrop-blur-xs sticky top-0 z-50 transition-all duration-300">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
             <h1 class="text-2xl font-bold tracking-wider text-red-500">L/G</h1>
             <div class="hidden md:flex space-x-8">

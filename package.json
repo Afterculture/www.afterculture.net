@@ -1,0 +1,14 @@
+{
+  "name": "www.afterculture.net",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i lexigraphy/input.css -o lexigraphy/tailwind.css --minify",
+    "watch": "tailwindcss -i lexigraphy/input.css -o lexigraphy/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "packageManager": "bun@1.2.14"
+}
