@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+body {
+    font-family: 'Roboto Mono', monospace;
+    background-color: #111111;
+    color: #EAEAEA;
+}
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    text-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+}
+.keyword {
+    color: #FF2D2D;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-style: dotted;
+    transition: all 0.2s ease-in-out;
+}
+.keyword:hover {
+    background-color: rgba(255, 45, 45, 0.1);
+    text-shadow: 0 0 8px rgba(255, 45, 45, 0.7);
+}
+.content-section {
+    border-left: 1px solid #FF2D2D;
+    padding-left: 2rem;
+    margin-bottom: 4rem;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.content-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.modal-backdrop {
+    transition: opacity 0.3s ease-in-out;
+}
+.modal-content {
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
